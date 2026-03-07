@@ -1,4 +1,4 @@
-1- Soustraction de deux nombres
+1- Soustraction de deux nombres \n
 2- Multiplication de deux nombres
 3- Division de deux nombres
 4- Nombre au carré
