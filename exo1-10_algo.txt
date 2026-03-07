@@ -1,0 +1,133 @@
+*1-Soustraction de deux nombres*
+Variables: a réel 
+           b réel 
+           c réel 
+Début    : AFFICHAGE "Entrer la valeur de a"
+           LIRE (a)
+           AFFICHAGE "ENTRER la valeur de b"
+           LIRE (b)
+           c← a-b
+           AFFICHAGE(c)
+Fin
+
+*2-Multiplication de deux nombres*
+Variables: a réel 
+           b réel 
+           c réel 
+Début    : AFFICHAGE "Entrer la valeur de a"
+           LIRE (a)
+           AFFICHAGE "ENTRER la valeur de b"
+           LIRE (b)
+           c← a*b
+           AFFICHAGE(c)
+Fin
+
+*3-Division de deux nombres*
+Variables: a réel 
+           b réel différent de 0
+           c réel 
+Début    : AFFICHAGE "Entrer la valeur de a"
+           LIRE (a)
+           AFFICHAGE "Entrer la valeur de b"
+           LIRE (b)
+           c← a/b
+           AFFICHAGE(c)
+Fin
+
+*4-Mettre un nombre au carré*
+Variables: a réel 
+           b réel 
+Début    : AFFICHAGE "Entrerla valeur de a"
+           LIRE (a)
+           b←a*a
+           AFFICHAGE (b)
+Fin
+
+*5- Transformer prix HT en prix TTC*
+Variables: incl_tax réel positif different de 0
+           excl_tax réel positif different de 0
+           tva decimal entre 0 et 1
+Début    : AFFICHAGE ("Entrer la valeur hors taxe")
+           LIRE (excl_tax)
+           AFFICHAGE ("Entrer le TVA")
+           LIRE (tva)
+           incl_tax← excl_tax*(1+tva)
+           AFFICHAGE ("Le prix TTC est:", incl_tax)
+Fin
+
+*6- Calculer la somme des n premiers entiers positifs*
+Variables: n entier positif
+           total entier positif
+Début    : AFFICHAGE ("Entrer la valeur de n")
+           total← n*(n+1)/2
+           LIRE ("La somme des", n, "premiers entiers positifs est", total)
+
+*7- Vérifier si un entier x est un multiple d'un entier n*
+Variables: x entier positif 
+           n entier positif différent de 0 inférieur à x
+           multiple BOOLEEN
+Début    : AFFICHAGE ("Entrer la valeur de x")
+           LIRE (x)
+           AFFICHAGE ("Entrer la valeur de n")
+           multiple ← x % n=0
+           AFFICHAGE(multiple)
+Fin
+
+*8- Calculer le nombre de termes entre deux bornes entiers*
+Variables: upper_bound entier diffférent de 0
+           lower_bound entier strictement inférieur à upper_bound
+           term entier positif différent de 0
+Début    : AFFICHAGE ("Entrer la borne inférieure)
+           LIRE(lower_bound)
+           AFFICHAGE ("Entrer la borne supérieure)
+           LIRE (upper_bound)
+           term ← upper_bound - lower_bound + 1
+           AFFICHAGE(term)
+Fin
+
+*9- Calculer l'âge d'une personne à une année donnée*
+Variables: age entier positif différent de 0
+           name caractère
+           birth_year entier positif supérieur à 0
+           year entier positif strictement supérieur à birth_year
+Début   :  AFFICHAGE ("Entrer le nom de la personne")
+           LIRE(name)
+           AFFICHAGE ("Entrer sa date de naissance")
+           LIRE (birth_year)
+           AFFICHAGE("Entrer l'année pour laquelle vous voulez savoir son âge")
+           LIRE(year)
+           age← year - birth_year
+           AFFICHAGE (name, "a", age,"ans en", year)
+
+
+*10- Calculer le volume d'une sphère*
+Variables: r réel superieur à 0
+           volume réel 
+Début    : AFFICHAGE("Entrer la valeur du rayon")
+           LIRE (r)
+           volume ← 88*r*r*r/21
+           LIRE (volume)
+Fin
+
+
+
+           
+           
+           
+
+           
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
